@@ -16,7 +16,7 @@ Performs the login by username and password. It requires cookies enabled.
 
 **Method(s)**: `GET`
 
-**Parameter(s)**: none
+**Parameter(s)**: The auth cookie provided in the last login.
 
 **Returns**: The string "ok" in case of success. An object with `code` and `message` fields in case of error. In case of success, the auth cookie is removed.
 
@@ -24,3 +24,15 @@ Performs the login by username and password. It requires cookies enabled.
 
 Performs the logout.
 
+## Me
+**Resource**: `/rest-api/Me`
+
+**Method(s)**: `GET`
+
+**Parameter(s)**: The auth cookie provided in the last login.
+
+**Returns**: The object with the user data or `null` in case of expired or missing cookie
+
+**Description**
+
+The call returns the data of the current logged user.
