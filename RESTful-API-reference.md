@@ -9,7 +9,9 @@
 
 **Description**
 
-Performs the login by username and password. It requires cookies enabled.
+Performs the login by username and password. It requires cookies.
+
+In case of multiple request, every request provides a new authentication cookie and invalidates the previous.
 
 ## Logout
 **Resource**: `/rest-api/Logout`
