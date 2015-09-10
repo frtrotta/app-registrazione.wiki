@@ -1,4 +1,15 @@
-## Login
+## Introduction
+HTTP requests con use either JSON or NVP (Name Value Pair) for both the query string and the body.
+
+Regardind the body, the currently supported content types are:
+- `application/json`
+- `application/json;charset=UTF-8`
+- `application/x-www-form-urlencoded`
+- `multipart/form-data`
+
+## Authentication
+
+### Login
 **Resource**: `/rest-api/Login`
 
 **Method(s)**: `GET`, `POST`
@@ -13,7 +24,7 @@ Performs the login by username and password. It requires cookies.
 
 In case of multiple request, every request provides a new authentication cookie and invalidates the previous.
 
-## Logout
+### Logout
 **Resource**: `/rest-api/Logout`
 
 **Method(s)**: `GET`, `POST`
@@ -26,7 +37,7 @@ In case of multiple request, every request provides a new authentication cookie 
 
 Performs the logout.
 
-## Me
+### Me
 **Resource**: `/rest-api/Me`
 
 **Method(s)**: `GET`
@@ -38,3 +49,11 @@ Performs the logout.
 **Description**
 
 The call returns the data of the current logged user.
+
+## Resources
+### Querying the collections
+Any read operation can define parameters for filtering, sorting and limiting the number of results.
+
+The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collections/reference/querying-collections.html).
+
+### To be completed
