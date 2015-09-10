@@ -56,4 +56,20 @@ Any read operation can define parameters for filtering, sorting and limiting the
 
 The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collections/reference/querying-collections.html).
 
-### To be completed
+### Gara
+**Resource**: `/rest-api/Gara`
+
+**Method(s)**: `GET`
+
+**Parameter(s)**: Filter parameters according to [Deployd standard](http://docs.deployd.com/docs/collections/reference/querying-collections.html). No authentication is required.
+
+**Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
+
+### TesseratiFitri
+**Resource**: `/rest-api/TesseratiFitri`
+
+**Method(s)**: `GET`
+
+**Parameter(s)**: Filter parameters according to [Deployd standard](http://docs.deployd.com/docs/collections/reference/querying-collections.html). No authentication is required.
+
+**Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
