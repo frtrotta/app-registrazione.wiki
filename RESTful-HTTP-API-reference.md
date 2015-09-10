@@ -61,7 +61,7 @@ The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collectio
 
 **Method(s)**: `GET`
 
-**Parameter(s)**: Filter parameters according to [Querying the collections](#Querying the collections). No authentication is required.
+**Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections). No authentication is required.
 
 **Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
 
@@ -70,6 +70,6 @@ The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collectio
 
 **Method(s)**: `GET`
 
-**Parameter(s)**: Filter parameters according to [Querying the collections](#Querying the collections). No authentication is required.
+**Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections). No authentication is required.
 
 **Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
