@@ -14,7 +14,7 @@ Regardind the body, the currently supported content types are:
 
 **Method(s)**: `GET`, `POST`
 
-**Parameter(s)**: `username`, `password`
+**Parameter(s)**: `email`, `password`
 
 **Returns**: The string `Ok`. An object with `code` and `message` fields in case of error. An authentication token is set as a cookie.
 
