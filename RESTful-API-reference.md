@@ -16,7 +16,7 @@ In case of multiple request, every request provides a new authentication cookie 
 ## Logout
 **Resource**: `/rest-api/Logout`
 
-**Method(s)**: `GET`
+**Method(s)**: `GET`, `POST`
 
 **Parameter(s)**: The auth cookie provided in the last login.
 
