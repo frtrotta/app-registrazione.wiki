@@ -5,7 +5,7 @@
 
 **Parameter(s)**: `username`, `password`
 
-**Returns**: The value of an authentication token. The token is also set in a cookie.
+**Returns**: The string `Ok`. An object with `code` and `message` fields in case of error. An authentication token is set as a cookie.
 
 **Description**
 
@@ -20,7 +20,7 @@ In case of multiple request, every request provides a new authentication cookie 
 
 **Parameter(s)**: The auth cookie provided in the last login.
 
-**Returns**: The string "ok" in case of success. An object with `code` and `message` fields in case of error. In case of success, the auth cookie is removed.
+**Returns**: The string `Ok` in case of success. An object with `code` and `message` fields in case of error. In case of success, the auth cookie is removed.
 
 **Description**
 
