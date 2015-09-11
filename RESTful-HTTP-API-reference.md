@@ -64,7 +64,7 @@ The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collectio
 **Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections). No authentication is required.
 
 **Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
-The `Abilitazione...` child objects are filtered (`finoAl` greater than current datetime) and ordered (`finoAl` ascendent).
+The `Abilitazione...` child objects are ordered by `id` (of the inner element) and by `finoAl` ascendent. To get the current elements, one can iterate the group and take the first that has `finoAl` greater than current datetime, for each different `id`.
 
 ### TesseratiFitri
 **Resource**: `/rest-api/TesseratiFitri`
