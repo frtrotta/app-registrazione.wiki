@@ -57,7 +57,7 @@ Any read operation can define parameters for filtering, sorting and limiting the
 The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collections/reference/querying-collections.html).
 
 ### Gara
-**Resource**: `/rest-api/Gara`
+**Resource**: `/rest-api/Gara[/<id>]`
 
 **Method(s)**: `GET`
 
@@ -67,10 +67,22 @@ The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collectio
 The `Abilitazione...` child objects are ordered by `id` (of the inner element) and by `finoAl` ascendent. To get the current elements, one can iterate the group and take the first that has `finoAl` greater than current datetime, for each different `id`.
 
 ### TesseratiFitri
-**Resource**: `/rest-api/TesseratiFitri`
+**Resource**: `/rest-api/TesseratiFitri[/<tessera>]`
 
 **Method(s)**: `GET`
 
 **Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections). No authentication is required.
+
+**Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
+
+### Utente
+**Resource**: `/rest-api/Utente[/<id>]`
+
+**Method(s)**:
+- `GET`: read. Everybody can read.
+- `POST`: update. Only Amministratore can update.
+- `PUT`: create. Only Amministratore can create a user that is Amministratore.
+
+**Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections).
 
 **Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
