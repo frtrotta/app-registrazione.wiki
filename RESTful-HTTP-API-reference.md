@@ -79,9 +79,8 @@ The `Abilitazione...` child objects are ordered by `id` (of the inner element) a
 **Resource**: `/rest-api/Utente[/<id>]`
 
 **Method(s)**:
-- `GET`: read. Everybody can read.
-- `POST`: update. Only Amministratore can update.
-- `PUT`: create. Only Amministratore can create a user that is Amministratore.
+- `GET`: read. Everybody can read, therefore usecure fields (e.g. password) are removed.
+- `POST`, `PUT`: update (in case of `id` provided) or creation. Only Amministratore can update and only Amministratore can create a user that is Amministratore. Please consider that `gettoneAutenticazione` and `gettoneAutenticazioneScadeIl` cannot be influenced during update and creation.  
 
 **Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections).
 
