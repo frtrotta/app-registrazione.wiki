@@ -87,7 +87,7 @@ The `Abilitazione...` child objects are ordered by `id` (of the inner element) a
 
 **Method(s)**:
 - `GET`: read. Everybody can read, therefore usecure fields (e.g. password) are removed.
-- `POST`, `PUT`: update (in case of `id` provided) or creation. Only Amministratore can update and only Amministratore can create a user that is Amministratore. Please consider that `gettoneAutenticazione` and `gettoneAutenticazioneScadeIl` cannot be influenced during update and creation.  
+- `POST`, `PUT`: update (in case of `id` provided) or creation. Only Amministratore can update, and only Amministratore can create a user that is Amministratore. Please consider that `gettoneAutenticazione` and `gettoneAutenticazioneScadeIl` cannot be set in both update and creation.  
 
 **Parameter(s)**: Filter parameters according to [Querying the collections](#querying-the-collections).
 
