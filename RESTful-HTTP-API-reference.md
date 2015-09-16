@@ -6,6 +6,12 @@ Regardind the body, the currently supported content types are:
 - `application/json;charset=UTF-8`
 - `application/x-www-form-urlencoded`
 - `multipart/form-data`
+## Date and time format
+Date must be either in the format `yyyy/MM/dd` or `yyyy-MM-dd` (according to the format definition of the `date` filter of AngulaJS).
+
+The time must be in the format `HH:mm:ss`.
+
+The date and time must be either in the format `yyyy/MM/dd HH:mm:ss` or `yyyy-MM-dd HH:mm:ss`.
 
 ## Authentication
 
