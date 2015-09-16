@@ -8,11 +8,11 @@ Regardind the body, the currently supported content types are:
 - `multipart/form-data`
 
 ## Date and time format
-Date must be either in the format `yyyy/MM/dd` or `yyyy-MM-dd` (according to the format definition of the `date` filter of AngulaJS).
+Date strings must be defined either in the format `yyyy/MM/dd` or in the format `yyyy-MM-dd`, according to the format definition of the `date` filter of AngularJS.
 
-The time must be in the format `HH:mm:ss`.
+Time strings must be in the format `HH:mm:ss`.
 
-The date and time must be either in the format `yyyy/MM/dd HH:mm:ss` or `yyyy-MM-dd HH:mm:ss`.
+The datetime strings must be either in the format `yyyy/MM/dd HH:mm:ss` or in the format `yyyy-MM-dd HH:mm:ss`.
 
 ## Authentication
 
@@ -64,7 +64,7 @@ Any read operation can define parameters for filtering, sorting and limiting the
 The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collections/reference/querying-collections.html).
 
 ### Gara
-**Resource**: `/rest-api/Gara[/<id>]`
+**Resource**: `/rest-api/Gara[/<id>][/view]`
 
 **Method(s)**: `GET`
 
@@ -74,7 +74,7 @@ The API adheres to the [Deployd standard](http://docs.deployd.com/docs/collectio
 The `Abilitazione...` child objects are ordered by `id` (of the inner element) and by `finoAl` ascendent. To get the current elements, one can iterate the group and take the first that has `finoAl` greater than current datetime, for each different `id`.
 
 ### TesseratiFitri
-**Resource**: `/rest-api/TesseratiFitri[/<tessera>]`
+**Resource**: `/rest-api/TesseratiFitri[/<tessera>][/view]`
 
 **Method(s)**: `GET`
 
@@ -83,7 +83,7 @@ The `Abilitazione...` child objects are ordered by `id` (of the inner element) a
 **Returns**: An array of objects, with child objects. By default the number of objects is limited to 50.
 
 ### Utente
-**Resource**: `/rest-api/Utente[/<id>]`
+**Resource**: `/rest-api/Utente[/<id>][/view]`
 
 **Method(s)**:
 - `GET`: read. Everybody can read, therefore usecure fields (e.g. password) are removed.
